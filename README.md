@@ -108,3 +108,7 @@ Element sources for the seven objects
 - https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=3200&full-prec=true
 - https://astro.vanbuitenen.nl/minorplanet/Eros
 - https://astro.vanbuitenen.nl/minorplanet/Ryugu
+
+## License
+
+OrbitClock is available under the [MIT License](LICENSE).
