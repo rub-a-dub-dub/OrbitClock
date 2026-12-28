@@ -1,0 +1,20 @@
+.build
+work
+dist
+outputs
+.DS_Store
+
+# Local configuration, credentials, and signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+.netrc
